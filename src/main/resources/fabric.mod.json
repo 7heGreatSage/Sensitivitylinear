@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "directionalsens",
+  "version": "${version}",
+  "name": "Directional Sensitivity",
+  "description": "Customize horizontal, diagonal, and vertical mouse sensitivity independently to fix underflicks and overflicks.",
+  "authors": [
+    "Custom Mod"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.directionalsens.DirectionalSensMod"
+    ],
+    "modmenu": [
+      "com.directionalsens.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "directionalsens.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

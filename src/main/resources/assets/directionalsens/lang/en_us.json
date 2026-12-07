@@ -1,0 +1,11 @@
+{
+  "key.category.directionalsens.main": "Directional Sensitivity",
+  "key.directionalsens.open_menu": "Open Sensitivity Menu",
+  "screen.directionalsens.title": "Directional Sensitivity",
+  "screen.directionalsens.enabled": "Directional Scaling: %s",
+  "screen.directionalsens.horizontal": "Horizontal (0°): %sx",
+  "screen.directionalsens.diagonal": "Diagonal (45°): %sx",
+  "screen.directionalsens.vertical": "Vertical (90°): %sx",
+  "screen.directionalsens.preset": "Preset: %s",
+  "screen.directionalsens.reset": "Reset (1.00x)"
+}
